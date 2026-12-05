@@ -109,6 +109,7 @@ The [repository](https://github.com/marcinciapa/tutorials) for exercises related
 
 ## My learnings
 Here's the log of my learnings, divided by months. Feel free to spy me on my progress.
+- [December 2026](monthly/2026/DEC/README.MD)
 - [November 2026](monthly/2026/NOV/README.MD)
 - [October 2026](monthly/2026/OCT/README.MD)
 - [September 2026](monthly/2026/SEP/README.MD)
