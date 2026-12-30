@@ -47,18 +47,6 @@ Chapter 2: Defining Nonfunctional Requirements
 
 # Projects - software
 
-## Equino
-
-- [Delete Tags, Tag Sets, Dashboard: controller integration tests](https://github.com/equino-actracker/actracker-api/pull/198)
-
 ## Actracker
 
--
-
-# Projects - hardware
-
--
-
-# Tutorials
-
-- [Title](https://github.com/link)
+- [Delete Tags, Tag Sets, Dashboard: controller integration tests](https://github.com/equino-actracker/actracker-api/pull/198)
